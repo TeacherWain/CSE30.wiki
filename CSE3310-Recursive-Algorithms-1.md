@@ -1,0 +1,1 @@
+Students learn how to use a new program control flow mechanism called recursion. They then use this mechanism to write a number of basic recursive algorithms and programs such as a recursive version of the binary search, the quick sort and the merge sort.
